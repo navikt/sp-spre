@@ -9,4 +9,4 @@ En subsumsjon beskriver hvordan en lovregel er brukt på en sak. Appen leser sub
 ## Integrasjoner
 
 - **Mottar** subsumsjoner fra Spleis på topicen `tbd.subsumsjon.v1`, og vedtak og forkastinger fra rapiden.
-- **Sender** til topicen `flex.omrade-helse-etterlevelse`. Blant annet [sparkiv-subsumsjon](https://github.com/navikt/sparkiv-subsumsjon) og [spydig](https://github.com/navikt/spydig) leser den.
+- **Sender** til topicen `flex.omrade-helse-etterlevelse`. Blant annet [sp-sparkiv-subsumsjon](https://github.com/navikt/sp-sparkiv-subsumsjon) og [sp-spydig](https://github.com/navikt/sp-spydig) leser den.

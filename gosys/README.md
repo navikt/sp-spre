@@ -14,5 +14,5 @@ Appen sjekker for duplikater, så samme hendelse gir bare én journalpost.
 
 - **Mottar** hendelser fra Spleis på rapiden.
 - **Henter** navn på personen fra Speed, navn på arbeidsgiveren fra Enhetsregisteret og forsikringsopplysninger fra sp-forsikring.
-- **Lager** PDF-en med [sprinter](https://github.com/navikt/helse-sprinter).
+- **Lager** PDF-en med [sprinter](https://github.com/navikt/sp-sprinter).
 - **Journalfører** i Joark (`dokarkiv`).

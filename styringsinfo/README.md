@@ -27,4 +27,4 @@ Hva gjør man ved feilsitasjonen `Feil ved håndtering av vedtak_fattet: Nå kom
    - P.S.S Her kan det være at du må utvide tidsintervallet på søket for å få treff, avhengig av hvor lenge det har feilet.  
 5. Kopier taggene  du fant frem i punkt 4 og lim de inn som value i mapet `manuelleTags` i `VedtakFattet`-klassen i dette prosjektet
    - Taggene skal limes inn i samme entry som du allerede har besudlet key'en til `x_id` fra punkt 3. 
-   - Eksempelvis som gjort [her](https://github.com/navikt/helse-spre/commit/cf26da42fd186e2d514f15d8045624910938b5f0)
+   - Eksempelvis som gjort [her](https://github.com/navikt/sp-spre/commit/cf26da42fd186e2d514f15d8045624910938b5f0)

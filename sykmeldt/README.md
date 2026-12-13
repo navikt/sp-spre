@@ -2,7 +2,7 @@
 
 Sender opplysninger fra Spleis til den sykmeldte, slik at hen får se og uttale seg om dem.
 
-Denne appen må ikke forveksles med [sporbar](https://github.com/navikt/helse-sporbar).
+Denne appen må ikke forveksles med [sporbar](https://github.com/navikt/sp-sporbar).
 
 ## Hva appen gjør
 
