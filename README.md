@@ -1,9 +1,9 @@
 # Spre
-[![Build gosys](https://github.com/navikt/helse-spre/actions/workflows/gosys.yml/badge.svg)](https://github.com/navikt/helse-spre/actions/workflows/gosys.yml)
-[![Build oppgaver](https://github.com/navikt/helse-spre/actions/workflows/oppgaver.yml/badge.svg)](https://github.com/navikt/helse-spre/actions/workflows/oppgaver.yml)
-[![Build styringsinfo](https://github.com/navikt/helse-spre/actions/workflows/styringsinfo.yml/badge.svg)](https://github.com/navikt/helse-spre/actions/workflows/styringsinfo.yml)
-[![Build subsumsjon](https://github.com/navikt/helse-spre/actions/workflows/subsumsjon.yml/badge.svg)](https://github.com/navikt/helse-spre/actions/workflows/subsumsjon.yml)
-[![Build sykmeldt](https://github.com/navikt/helse-spre/actions/workflows/sykmeldt.yml/badge.svg)](https://github.com/navikt/helse-spre/actions/workflows/sykmeldt.yml)
+[![Build gosys](https://github.com/navikt/sp-spre/actions/workflows/main-gosys.yml/badge.svg)](https://github.com/navikt/sp-spre/actions/workflows/main-gosys.yml)
+[![Build oppgaver](https://github.com/navikt/sp-spre/actions/workflows/main-oppgaver.yml/badge.svg)](https://github.com/navikt/sp-spre/actions/workflows/main-oppgaver.yml)
+[![Build styringsinfo](https://github.com/navikt/sp-spre/actions/workflows/main-styringsinfo.yml/badge.svg)](https://github.com/navikt/sp-spre/actions/workflows/main-styringsinfo.yml)
+[![Build subsumsjon](https://github.com/navikt/sp-spre/actions/workflows/main-subsumsjon.yml/badge.svg)](https://github.com/navikt/sp-spre/actions/workflows/main-subsumsjon.yml)
+[![Build sykmeldt](https://github.com/navikt/sp-spre/actions/workflows/main-sykmeldt.yml/badge.svg)](https://github.com/navikt/sp-spre/actions/workflows/main-sykmeldt.yml)
 
 Apper som lytter på hendelser fra Spleis og Spesialist og sprer informasjonen videre, til andre team, til arkivet eller til analyse. Hver app har en egen README med mer om integrasjonene.
 
@@ -18,6 +18,8 @@ Apper som lytter på hendelser fra Spleis og Spesialist og sprer informasjonen v
 | [sykmeldt](sykmeldt/README.md) | Sender inntekter fra a-ordningen som skal forelegges den sykmeldte | Team Flex |
 
 Modulen [felles](felles) er et bibliotek som appene deler.
+
+Imagene heter `sp-spre-[modul]` etter repoet, men Nais-applikasjonene heter av historiske grunner `spre-[modul]` og ikke `sp-spre-[modul]`.
 
 ## Legge til en ny gradle-modul
 

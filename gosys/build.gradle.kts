@@ -1,12 +1,11 @@
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
 plugins {
-    id("no.nav.sykepenger.deployable")
+    id("no.nav.sykepenger.gradle-plugins.deployable")
 }
 
 sykepengerDeployable {
     mainClass = "no.nav.helse.spre.gosys.AppKt"
-    imageName = "helse-spre-gosys"
 }
 
 dependencies {
@@ -40,7 +39,7 @@ tasks.withType<KotlinCompile> {
     }
 }
 
-// ktlint-versjonen no.nav.sykepenger.module drar inn bruker en Kotlin-frontend som ikke forstår
+// ktlint-versjonen no.nav.sykepenger.gradle-plugins.module drar inn bruker en Kotlin-frontend som ikke forstår
 // context parameters, og klarer derfor ikke å parse kildekoden i denne modulen.
 ktlint {
     version = "1.8.0"

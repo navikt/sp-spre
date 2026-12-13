@@ -1,4 +1,4 @@
-rootProject.name = "spreapper"
+rootProject.name = "sp-spre-parent"
 include(
     "felles",
     "gosys",
