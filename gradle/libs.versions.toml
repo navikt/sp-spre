@@ -1,7 +1,7 @@
 [versions]
 flyway = "13.13.0"
 ktor = "3.6.2"
-sykepengerGradlePlugins = "20261213.0949"
+sykepengerGradlePlugins = "20261214.0829"
 tbd-libs = "20261213.0952"
 
 [libraries]
